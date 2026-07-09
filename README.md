@@ -8,6 +8,10 @@ Chúng tôi mong muốn xây dựng cộng đồng yêu thích ong dú, góp ph�
 
 ## Giới Thiệu Ong Dú Việt
 
+<p align="center">
+<img src="https://ongduviet.vn/wp-content/uploads/2026/07/nuoi-ong-du.jpg" width="900">
+</p>
+
 Ong Dú Việt hoạt động với mục tiêu mang đến nguồn **ong dú giống chất lượng**, đồng thời chia sẻ kiến thức thực tế giúp người mới bắt đầu cũng như người nuôi chuyên nghiệp phát triển đàn ong hiệu quả.
 
 Lĩnh vực hoạt động gồm:
@@ -38,11 +42,15 @@ Ong dú là loài ong không có ngòi đốt, thân thiện với con người 
 
 Ong Dú Việt thường xuyên cập nhật các nội dung hữu ích như:
 
-* Ong dú là gì?
-* Cách lựa chọn ong dú giống.
-* Kỹ thuật chăm sóc ong dú.
-* Phương pháp nhân đàn.
-* Thu hoạch và bảo quản mật ong dú.
+* Ong dú là gì? https://ongduviet.vn/gioi-thieu-ong-du-viet/
+* Hướng Dẫn Tách Đàn & Bắt Ong. https://ongduviet.vn/huong-dan-ky-thuat
+* Công Dụng & Cách Dùng Mật Ong Dú. https://ongduviet.vn/cong-dung-mat-ong-du
+* Kiến Thức Về Loài Ong Dú https://ongduviet.vn/con-ong-du
+* Cẩm nang nuôi ong https://ongduviet.vn/cam-nang-ong-du
+* Cách lựa chọn ong dú giống. https://ongduviet.vn/ong-du-giong
+* Kỹ thuật chăm sóc ong dú.  https://ongduviet.vn/ky-thuat-nuoi-ong-du
+* Phương pháp nhân đàn. https://ongduviet.vn/ky-thuat-nuoi-ong-du
+* Thu hoạch và bảo quản mật ong dú.  https://ongduviet.vn/mat-ong-du
 * Kinh nghiệm nuôi ong dú thực tế.
 
 Mục tiêu của chúng tôi là xây dựng nguồn tài liệu đáng tin cậy dành cho cộng đồng yêu thích ong dú tại Việt Nam.
@@ -53,7 +61,7 @@ Mục tiêu của chúng tôi là xây dựng nguồn tài liệu đáng tin c�
 
 Nếu bạn muốn biết thêm về quá trình hình thành, định hướng phát triển và các hoạt động của Ong Dú Việt, vui lòng truy cập:
 
-**👉 https://ongduviet.vn/gioi-thieu-ong-du-viet/**
+👉 https://ongduviet.vn/hop-tac-nuoi-ong-du
 
 Website còn cung cấp nhiều bài viết chuyên sâu về kỹ thuật nuôi ong dú, chăm sóc đàn ong, nhân giống và các kiến thức hữu ích dành cho người mới bắt đầu.
 
@@ -61,8 +69,10 @@ Website còn cung cấp nhiều bài viết chuyên sâu về kỹ thuật nuôi
 
 ## Kết Nối Cùng Ong Dú Việt
 
-🌐 Website: https://ongduviet.vn
+🌐 Website Ong dú việt: https://ongduviet.vn
 
-📖 Trang giới thiệu: https://ongduviet.vn/gioi-thieu-ong-du-viet/
+Bạn cần tư vấn sản phẩm hay giải pháp thi công tối ưu?
+
+📖 Liên hệ: https://ongduviet.vn/lien-he
 
 Chúng tôi luôn sẵn sàng đồng hành cùng những người yêu thích ong dú và mong muốn phát triển mô hình nuôi ong bền vững tại Việt Nam.
